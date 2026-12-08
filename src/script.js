@@ -4,8 +4,9 @@
  * @returns {number} Example: "hello" -> 5
  */
 function getStringLength(str) {
-  // TODO: Implement function
+  return str.length;
 }
+console.log(getStringLength("hello"));
 
 /**
  * Task 1.2: Перевести рядок у верхній регістр (великі літери).
@@ -13,8 +14,9 @@ function getStringLength(str) {
  * @returns {string} Example: "hello" -> "HELLO"
  */
 function toUpperCase(str) {
-  // TODO: Implement function
+  return str.toUpperCase(str);
 }
+console.log(toUpperCase("hello"));
 
 /**
  * Task 1.3: Очистити рядок від пробілів на початку та в кінці.
@@ -22,16 +24,16 @@ function toUpperCase(str) {
  * @returns {string} Example: " hello " -> "hello"
  */
 function trimString(str) {
-  // TODO: Implement function
+  return str.trim();
 }
-
+console.log(trimString(" hello "));
 /**
  * Task 1.4: Повернути останній символ рядка.
  * @param {string} str
  * @returns {string} Example: "JavaScript" -> "t"
  */
 function getLastChar(str) {
-  // TODO: Implement function
+  return str[str.length - 1];
 }
 
 /**
@@ -41,9 +43,8 @@ function getLastChar(str) {
  * @returns {string} Example: ("Hello", "World") -> "Hello World"
  */
 function combineStrings(str1, str2) {
-  // TODO: Implement function
+  return str1 + " " + str2;
 }
-
 /**
  * Task 1.6: Замінити перше входження слова у рядку на інше слово.
  * @param {string} str
@@ -52,7 +53,7 @@ function combineStrings(str1, str2) {
  * @returns {string} Example: ("I like apples", "apples", "oranges") -> "I like oranges"
  */
 function replaceWord(str, target, replacement) {
-  // TODO: Implement function
+  return str.replace(target, replacement);
 }
 
 /**
@@ -63,7 +64,7 @@ function replaceWord(str, target, replacement) {
  * @returns {string} Example: ("JavaScript", 0, 4) -> "Java"
  */
 function getSubstring(str, start, end) {
-  // TODO: Implement function
+  return str.substring(start, end);
 }
 
 /**
@@ -73,8 +74,9 @@ function getSubstring(str, start, end) {
  * @returns {string} Example: ("abc", 3) -> "abcabcabc"
  */
 function repeatString(str, count) {
-  // TODO: Implement function
+  return str.repeat(count);
 }
+
 
 /**
  * Task 1.9: Заповнити початок рядка символом '*' до вказаної довжини.
@@ -83,7 +85,7 @@ function repeatString(str, count) {
  * @returns {string} Example: ("5678", 8) -> "****5678"
  */
 function padStartWithAsterisk(str, targetLength) {
-  // TODO: Implement function
+  return str.padStart(targetLength, '*');
 }
 
 /**
@@ -92,16 +94,15 @@ function padStartWithAsterisk(str, targetLength) {
  * @returns {string} Example: "hello" -> "string", 42 -> "number"
  */
 function getType(value) {
-  // TODO: Implement function
+  return typeof value;
 }
-
 /**
  * Task 1.11: Перетворити рядок у ціле число (parseInt).
  * @param {string} str
  * @returns {number} Example: "42px" -> 42, "100" -> 100
  */
 function parseInteger(str) {
-  // TODO: Implement function
+  return parseInt(str);
 }
 
 /**
@@ -109,8 +110,8 @@ function parseInteger(str) {
  * @param {any} value
  * @returns {boolean} Example: NaN -> true, "abc" -> false, 123 -> false
  */
-function checkIsNaN(value) {
-  // TODO: Implement function
+function roundToDecimal(num, decimals) {
+  return Number(num.toFixed(decimals));
 }
 
 /**
@@ -119,8 +120,8 @@ function checkIsNaN(value) {
  * @param {number} decimals
  * @returns {number} Example: (3.14159, 2) -> 3.14
  */
-function roundToDecimal(num, decimals) {
-  // TODO: Implement function
+function roundDown(num) {
+  return Math.floor(num);
 }
 
 /**
@@ -128,8 +129,8 @@ function roundToDecimal(num, decimals) {
  * @param {number} num
  * @returns {number} Example: 3.7 -> 3, -3.2 -> -4
  */
-function roundDown(num) {
-  // TODO: Implement function
+function findMax(a, b, c) {
+  return Math.max(a, b, c);
 }
 
 /**
@@ -139,18 +140,17 @@ function roundDown(num) {
  * @param {number} c
  * @returns {number} Example: (5, 12, 3) -> 12
  */
-function findMax(a, b, c) {
-  // TODO: Implement function
+function getRemainder(a, b) {
+  return a % b;
 }
-
 /**
  * Task 1.16: Знайти остачу від ділення a на b за допомогою оператора %.
  * @param {number} a
  * @param {number} b
  * @returns {number} Example: (5, 2) -> 1, (8, 3) -> 2
  */
-function getRemainder(a, b) {
-  // TODO: Implement function
+function exponentiate(base, exponent) {
+  return base ** exponent;
 }
 
 /**
@@ -159,8 +159,8 @@ function getRemainder(a, b) {
  * @param {number} exponent
  * @returns {number} Example: (2, 3) -> 8, (4, 0.5) -> 2
  */
-function exponentiate(base, exponent) {
-  // TODO: Implement function
+function sumWithUnaryPlus(a, b) {
+  return +a + +b;
 }
 
 /**
@@ -170,7 +170,7 @@ function exponentiate(base, exponent) {
  * @returns {number} Example: ("2", "3") -> 5, ("10", 5) -> 15
  */
 function sumWithUnaryPlus(a, b) {
-  // TODO: Implement function
+  return +a + +b;
 }
 
 /**
@@ -181,16 +181,18 @@ function sumWithUnaryPlus(a, b) {
  * @returns {number} Example: (2, 5, 2) -> 14
  */
 function applyCompoundOperators(num, addVal, multVal) {
-  // TODO: Implement function
+  let result = num;
+  result += addVal;
+  result *= multVal;
+  return result;
 }
-
 /**
  * Task 1.20: Вивести в консоль (console.log) привітання у форматі "Hello, <name>!".
  * @param {string} name
  * @returns {void} Example: "Alex" -> console.log("Hello, Alex!")
  */
 function logGreeting(name) {
-  // TODO: Implement function
+  console.log("Hello, " + name + "!");
 }
 
 module.exports = {
@@ -215,3 +217,22 @@ module.exports = {
   applyCompoundOperators,
   logGreeting
 };
+
+
+console.log(getLastChar("JavaScript")); 
+console.log(combineStrings("Hello", "World"));
+console.log(replaceWord("I like apples", "apples", "oranges"));
+console.log(getSubstring("JavaScript", 0, 4));
+console.log(repeatString("abc", 3));
+console.log(padStartWithAsterisk("5678", 8));
+console.log(getType(42));
+console.log(parseInteger("42px"));
+console.log(checkIsNaN(NaN));
+console.log(roundToDecimal(3.14159, 2));
+console.log(roundDown(3.7));
+console.log(findMax(5, 12, 3));
+console.log(getRemainder(5, 2));
+console.log(exponentiate(2, 3));
+console.log(sumWithUnaryPlus("2", "3"));
+console.log(applyCompoundOperators(2, 5, 2));
+logGreeting("Alex");
