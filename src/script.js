@@ -1,198 +1,108 @@
-/**
- * Task 1.1: Повернути довжину рядка.
- * @param {string} str
- * @returns {number} Example: "hello" -> 5
- */
+
+// Завдання 1.1. Довжина рядка
 function getStringLength(str) {
-  // TODO: Implement function
+  return str.length; // Кількість символів
 }
 
-/**
- * Task 1.2: Перевести рядок у верхній регістр (великі літери).
- * @param {string} str
- * @returns {string} Example: "hello" -> "HELLO"
- */
+// Завдання 1.2. Великі літери
 function toUpperCase(str) {
-  // TODO: Implement function
+  return str.toUpperCase(); // Переводимо у верхній регістр
 }
 
-/**
- * Task 1.3: Очистити рядок від пробілів на початку та в кінці.
- * @param {string} str
- * @returns {string} Example: " hello " -> "hello"
- */
+// Завдання 1.3. Видалення зайвих пробілів
 function trimString(str) {
-  // TODO: Implement function
+  return str.trim(); // Видаляємо пробіли з початку та кінця
 }
 
-/**
- * Task 1.4: Повернути останній символ рядка.
- * @param {string} str
- * @returns {string} Example: "JavaScript" -> "t"
- */
+// Завдання 1.4. Останній символ рядка
 function getLastChar(str) {
-  // TODO: Implement function
+  return str.charAt(str.length - 1); // Індекс останнього символу
 }
 
-/**
- * Task 1.5: Об'єднати (конкатенувати) два рядки через пробіл.
- * @param {string} str1
- * @param {string} str2
- * @returns {string} Example: ("Hello", "World") -> "Hello World"
- */
+// Завдання 1.5. Об'єднання рядків
 function combineStrings(str1, str2) {
-  // TODO: Implement function
+  return str1 + " " + str2; // З'єднуємо через пробіл
 }
 
-/**
- * Task 1.6: Замінити перше входження слова у рядку на інше слово.
- * @param {string} str
- * @param {string} target
- * @param {string} replacement
- * @returns {string} Example: ("I like apples", "apples", "oranges") -> "I like oranges"
- */
+// Завдання 1.6. Заміна слова
 function replaceWord(str, target, replacement) {
-  // TODO: Implement function
+  return str.replace(target, replacement); // Замінюємо перше входження
 }
 
-/**
- * Task 1.7: Отримати частину рядка (підрядок) за вказаними індексами (від start до end).
- * @param {string} str
- * @param {number} start
- * @param {number} end
- * @returns {string} Example: ("JavaScript", 0, 4) -> "Java"
- */
+// Завдання 1.7. Отримання частини рядка
 function getSubstring(str, start, end) {
-  // TODO: Implement function
+  return str.substring(start, end); // Від start до end, не включаючи end
 }
 
-/**
- * Task 1.8: Повторити рядок вказану кількість разів.
- * @param {string} str
- * @param {number} count
- * @returns {string} Example: ("abc", 3) -> "abcabcabc"
- */
+// Завдання 1.8. Повторення рядка
 function repeatString(str, count) {
-  // TODO: Implement function
+  return str.repeat(count); // Повторюємо рядок count разів
 }
 
-/**
- * Task 1.9: Заповнити початок рядка символом '*' до вказаної довжини.
- * @param {string} str
- * @param {number} targetLength
- * @returns {string} Example: ("5678", 8) -> "****5678"
- */
+// Завдання 1.9. Доповнення рядка зірочками
 function padStartWithAsterisk(str, targetLength) {
-  // TODO: Implement function
+  return str.padStart(targetLength, "*"); // Додаємо зірочки на початок
 }
 
-/**
- * Task 1.10: Повернути тип даних переданого значення (за допомогою typeof).
- * @param {any} value
- * @returns {string} Example: "hello" -> "string", 42 -> "number"
- */
+// Завдання 1.10. Визначення типу даних
 function getType(value) {
-  // TODO: Implement function
+  return typeof value; // Повертаємо тип значення
 }
 
-/**
- * Task 1.11: Перетворити рядок у ціле число (parseInt).
- * @param {string} str
- * @returns {number} Example: "42px" -> 42, "100" -> 100
- */
+// Завдання 1.11. Перетворення рядка на число
 function parseInteger(str) {
-  // TODO: Implement function
+  return parseInt(str); // Перетворюємо на ціле число
 }
 
-/**
- * Task 1.12: Перевірити, чи є значення строго NaN (Number.isNaN).
- * @param {any} value
- * @returns {boolean} Example: NaN -> true, "abc" -> false, 123 -> false
- */
+// Завдання 1.12. Перевірка на NaN
 function checkIsNaN(value) {
-  // TODO: Implement function
+  return Number.isNaN(value); // Повертаємо true або false
 }
 
-/**
- * Task 1.13: Округлити число до вказаної кількості знаків після коми (результат має бути числом).
- * @param {number} num
- * @param {number} decimals
- * @returns {number} Example: (3.14159, 2) -> 3.14
- */
+// Завдання 1.13. Округлення числа
 function roundToDecimal(num, decimals) {
-  // TODO: Implement function
+  return Number(num.toFixed(decimals)); // Округлюємо та повертаємо число
 }
 
-/**
- * Task 1.14: Округлити число до меншого цілого (Math.floor).
- * @param {number} num
- * @returns {number} Example: 3.7 -> 3, -3.2 -> -4
- */
+// Завдання 1.14. Округлення вниз
 function roundDown(num) {
-  // TODO: Implement function
+  return Math.floor(num); // Округлюємо до меншого цілого
 }
 
-/**
- * Task 1.15: Знайти найбільше серед трьох чисел (Math.max).
- * @param {number} a
- * @param {number} b
- * @param {number} c
- * @returns {number} Example: (5, 12, 3) -> 12
- */
+// Завдання 1.15. Найбільше число
 function findMax(a, b, c) {
-  // TODO: Implement function
+  return Math.max(a, b, c); // Знаходимо максимум
 }
 
-/**
- * Task 1.16: Знайти остачу від ділення a на b за допомогою оператора %.
- * @param {number} a
- * @param {number} b
- * @returns {number} Example: (5, 2) -> 1, (8, 3) -> 2
- */
+// Завдання 1.16. Остача від ділення
 function getRemainder(a, b) {
-  // TODO: Implement function
+  return a % b; // Повертаємо остачу
 }
 
-/**
- * Task 1.17: Піднести base до степеня exponent за допомогою оператора **.
- * @param {number} base
- * @param {number} exponent
- * @returns {number} Example: (2, 3) -> 8, (4, 0.5) -> 2
- */
+// Завдання 1.17. Піднесення до степеня
 function exponentiate(base, exponent) {
-  // TODO: Implement function
+  return base ** exponent; // Підносимо число до степеня
 }
 
-/**
- * Task 1.18: Перетворити два значення у числа за допомогою унарних плюсів та повернути їх суму (+a + +b).
- * @param {any} a
- * @param {any} b
- * @returns {number} Example: ("2", "3") -> 5, ("10", 5) -> 15
- */
+// Завдання 1.18. Додавання двох значень
 function sumWithUnaryPlus(a, b) {
-  // TODO: Implement function
+  return +a + +b; // Перетворюємо значення на числа і додаємо
 }
 
-/**
- * Task 1.19: Створити змінну із значенням num, додати addVal (+=), помножити на multVal (*=) і повернути результат.
- * @param {number} num
- * @param {number} addVal
- * @param {number} multVal
- * @returns {number} Example: (2, 5, 2) -> 14
- */
+// Завдання 1.19. Комбіновані оператори
 function applyCompoundOperators(num, addVal, multVal) {
-  // TODO: Implement function
+  let result = num; // Створюємо змінну
+  result += addVal; // Додаємо значення
+  result *= multVal; // Множимо значення
+  return result; // Повертаємо результат
 }
 
-/**
- * Task 1.20: Вивести в консоль (console.log) привітання у форматі "Hello, <name>!".
- * @param {string} name
- * @returns {void} Example: "Alex" -> console.log("Hello, Alex!")
- */
+// Завдання 1.20. Привітання
 function logGreeting(name) {
-  // TODO: Implement function
+  console.log("Hello, " + name + "!"); // Виводимо привітання
 }
 
+// Експорт функцій для автоматичних тестів
 module.exports = {
   getStringLength,
   toUpperCase,
